@@ -1,0 +1,18 @@
+# Copyright (c) 2026 ZitaoTech
+# SPDX-License-Identifier: MIT
+
+if SHIELD_KEYPOINT_RECEIVER
+
+config ZMK_KEYBOARD_NAME
+    default "KeyPoint DG"
+
+config ZMK_SPLIT
+    default y
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+config ZMK_SPLIT_PERIPHERAL_HID_INDICATORS
+    default y
+
+endif # SHIELD_KEYPOINT_RECEIVER

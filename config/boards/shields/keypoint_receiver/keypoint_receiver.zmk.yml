@@ -1,0 +1,10 @@
+file_format: "1"
+id: keypoint_receiver
+name: KeyPoint Receiver
+type: shield
+features:
+  - keys
+  - mouse
+  - studio
+outputs:
+  - usb

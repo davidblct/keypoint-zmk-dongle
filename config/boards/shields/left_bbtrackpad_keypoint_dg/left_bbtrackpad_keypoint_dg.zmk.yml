@@ -1,0 +1,6 @@
+file_format: "1"
+id: left_bbtrackpad_keypoint_dg
+name: left_bbtrackpad_keypoint_dg
+type: shield
+features:
+  - mouse

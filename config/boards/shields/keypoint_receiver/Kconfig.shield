@@ -1,0 +1,5 @@
+# Copyright (c) 2026 ZitaoTech
+# SPDX-License-Identifier: MIT
+
+config SHIELD_KEYPOINT_RECEIVER
+    def_bool $(shields_list_contains,keypoint_receiver)

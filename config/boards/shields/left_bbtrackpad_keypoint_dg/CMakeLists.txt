@@ -1,0 +1,8 @@
+zephyr_library()
+zephyr_library_sources(../left_bbtrackpad_keypoint/custom_driver_left/a320.c)
+zephyr_library_sources(../left_bbtrackpad_keypoint/custom_driver_left/trackpad_led.c)
+zephyr_library_sources(../left_bbtrackpad_keypoint/custom_driver_left/custom_led.c)
+zephyr_library_include_directories(${ZEPHYR_BASE}/drivers)
+zephyr_library_include_directories(../../../include)
+zephyr_library_include_directories(${CMAKE_SOURCE_DIR}/include)
+zephyr_library_include_directories(../left_bbtrackpad_keypoint/custom_driver_left)

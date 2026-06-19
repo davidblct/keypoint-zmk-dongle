@@ -1,0 +1,53 @@
+---
+# keyboard firmware
+include:
+  - board: zitaotech_keypoint_left
+    shield: lpm_view;left_bbtrackpad_keypoint
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: firmware_left
+
+  - board: zitaotech_keypoint_right
+    shield: lpm_view;right_trackpoint_keypoint
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: firmware_right
+
+# dongle firmware
+  - board: nice_nano_v2
+    shield: keypoint_receiver
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: firmware_receiver
+
+  # ZMK v0.3 / Zephyr 3.5 board id. Zephyr 4.1 uses nrf52840dongle/nrf52840.
+  - board: nrf52840dongle_nrf52840
+    shield: keypoint_receiver
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: firmware_receiver_nrf52840dongle
+
+  - board: zitaotech_keypoint_left_dg
+    shield: lpm_view;left_bbtrackpad_keypoint_dg
+    artifact-name: firmware_left_dg
+
+  - board: zitaotech_keypoint_right_dg
+    shield: lpm_view;right_trackpoint_keypoint_dg
+    artifact-name: firmware_right_dg
+
+# reset firmware
+  - board: zitaotech_keypoint_left
+    shield: lpm_view;left_bbtrackpad_keypoint;settings_reset
+    artifact-name: reset_left
+
+  - board: zitaotech_keypoint_right
+    shield: lpm_view;right_trackpoint_keypoint;settings_reset
+    artifact-name: reset_right
+
+  - board: nice_nano_v2
+    shield: settings_reset
+    artifact-name: reset_nice_nano
+
+  - board: nrf52840dongle_nrf52840
+    shield: settings_reset
+    artifact-name: reset_nrf52840dongle

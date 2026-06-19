@@ -1,0 +1,6 @@
+file_format: "1"
+id: right_trackpoint_keypoint_dg
+name: right_trackpoint_keypoint_dg
+type: shield
+features:
+  - mouse

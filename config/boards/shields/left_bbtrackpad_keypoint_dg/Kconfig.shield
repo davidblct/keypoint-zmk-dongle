@@ -1,0 +1,5 @@
+# Copyright (c) 2026 ZitaoTech
+# SPDX-License-Identifier: MIT
+
+config SHIELD_LEFT_BBTRACKPAD_KEYPOINT_DG
+    def_bool $(shields_list_contains,left_bbtrackpad_keypoint_dg)

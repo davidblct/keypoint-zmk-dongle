@@ -1,0 +1,14 @@
+# .github/workflows/main.yml
+name: Build ZMK firmware
+
+on:
+  workflow_dispatch:
+  push:
+    paths-ignore:
+      - "keymap-drawer/**"
+
+jobs:
+  build:
+    uses: Iemooon/zmk/.github/workflows/build-user-config.yml@v0.3-branch
+    with:
+      fallback_binary: hex

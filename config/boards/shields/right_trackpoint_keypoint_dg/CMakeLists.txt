@@ -1,0 +1,7 @@
+zephyr_library()
+zephyr_library_sources(../right_trackpoint_keypoint/custom_driver_right/custom_led.c)
+zephyr_library_sources(../right_trackpoint_keypoint/custom_driver_right/trackpoint_0x15.c)
+zephyr_library_include_directories(${ZEPHYR_BASE}/drivers)
+zephyr_library_include_directories(../../../include)
+zephyr_library_include_directories(${CMAKE_SOURCE_DIR}/include)
+zephyr_library_include_directories(../right_trackpoint_keypoint/custom_driver_right)

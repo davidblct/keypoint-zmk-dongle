@@ -162,8 +162,8 @@ layers:
   - Ctl+END
   - {t: ▽, type: trans}
   - {type: held}
-  - '&m1'
-  - '&m2'
+  - ''
+  - ''
   - ''
   - ''
   - ''
@@ -294,9 +294,5 @@ combos:
   k: DELETE
 - p: [51, 50]
   k: {t: RAISE, h: toggle}
-- p: [43, 42]
-  k: '&m0'
 - p: [43, 44]
   k: Gui+L
-- p: [47, 48]
-  k: '&m3'
